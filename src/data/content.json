@@ -1,0 +1,402 @@
+{
+  "draft_mode": true,
+  "profile": {
+    "full_name": "Nadila Kusuma Dewi",
+    "nickname": "Nadila",
+    "greeting": "Halo, saya Nadila Kusuma Dewi.",
+    "intro_1": "Mahasiswa Teknik Informatika semester 7 di Institut Teknologi PLN, dengan fokus pada pengolahan dan visualisasi data menggunakan Excel dan Power BI.",
+    "intro_2": "Saya terbiasa mengolah data mentah menjadi wawasan yang mendukung pengambilan keputusan operasional, dan bekerja kolaboratif di dalam tim.",
+    "city": "Jakarta Barat, Indonesia",
+    "email": "nadilakusumad@gmail.com",
+    "photo": "/media/profile.jpg",
+    "cutout": "/media/profile-cutout.webp"
+  },
+  "hero": [
+    {
+      "title": "Data & Visualisasi",
+      "meta": "Data",
+      "desc": "Mengolah dan memvisualisasikan data dengan Excel dan Power BI. Menyelesaikan 8 modul Azure Databricks di Microsoft Learn.",
+      "color": "#2350D0",
+      "cutout": "/media/hero-data.png"
+    },
+    {
+      "title": "Intern Perencanaan PLN",
+      "meta": "Magang",
+      "desc": "Memetakan data aset jaringan kelistrikan dengan QGIS, serta melakukan asset tagging dan input data di IBM Maximo.",
+      "color": "#0B7285",
+      "cutout": "/media/hero-pln.png"
+    },
+    {
+      "title": "Google Student Ambassador",
+      "meta": "AI & Edukasi",
+      "desc": "Mengenalkan pemanfaatan Google Gemini secara etis dan praktis kepada mahasiswa di kampus. Gemini Certified Educator.",
+      "color": "#C2412D",
+      "cutout": "/media/hero-google.png"
+    },
+    {
+      "title": "Mentor Mahasiswa",
+      "meta": "Organisasi",
+      "desc": "Staff Divisi Mentor di Latihan Dasar Kepemimpinan Mahasiswa (LDKM) 2026.",
+      "color": "#6D3FC0",
+      "cutout": "/media/hero-mentor.png"
+    }
+  ],
+  "stats": [
+    {"value": "3,73", "label": "IPK S1 Teknik Informatika"},
+    {"value": "8", "label": "modul Azure Databricks selesai"},
+    {"value": "12.000", "label": "mahasiswa se-Indonesia dalam seleksi Google Student Ambassador"}
+  ],
+  "education": [
+    {
+      "degree": "S1 Teknik Informatika",
+      "school": "Institut Teknologi PLN",
+      "period": "2023 – sekarang",
+      "note": "IPK 3,73"
+    },
+    {"degree": "IPA Terpadu", "school": "SMAN 1 Biak", "period": "Lulus Mei 2022", "note": "Nilai rata-rata 81"}
+  ],
+  "projects": [
+    {
+      "title": "[ISI: judul proyek 1]",
+      "period": "[ISI: bulan & tahun]",
+      "role": "[ISI: peranmu di proyek ini]",
+      "tagline": "[ISI: satu kalimat, masalah apa yang diselesaikan]",
+      "points": [
+        {"bold": "Data:", "text": "[ISI: data apa, dari mana, berapa banyak]"},
+        {"bold": "Yang saya kerjakan:", "text": "[ISI: langkah utama dan tools]"},
+        {"bold": "Hasil:", "text": "[ISI: temuan, dashboard, atau dampaknya]"}
+      ],
+      "tools": [],
+      "link_label": "",
+      "link_url": "",
+      "background": "#2350D0",
+      "text_color": "#FFFFFF",
+      "highlight": "#FFD54A",
+      "tilt": 2
+    },
+    {
+      "title": "[ISI: judul proyek 2]",
+      "period": "[ISI: bulan & tahun]",
+      "role": "[ISI: peranmu di proyek ini]",
+      "tagline": "[ISI: satu kalimat, masalah apa yang diselesaikan]",
+      "points": [
+        {"bold": "Data:", "text": "[ISI: data apa, dari mana, berapa banyak]"},
+        {"bold": "Yang saya kerjakan:", "text": "[ISI: langkah utama dan tools]"},
+        {"bold": "Hasil:", "text": "[ISI: temuan, dashboard, atau dampaknya]"}
+      ],
+      "tools": [],
+      "link_label": "",
+      "link_url": "",
+      "background": "#14161B",
+      "text_color": "#F5F3EC",
+      "highlight": "#FFD54A",
+      "tilt": -2
+    },
+    {
+      "title": "[ISI: judul proyek 3]",
+      "period": "[ISI: bulan & tahun]",
+      "role": "[ISI: peranmu di proyek ini]",
+      "tagline": "[ISI: satu kalimat, masalah apa yang diselesaikan]",
+      "points": [
+        {"bold": "Data:", "text": "[ISI: data apa, dari mana, berapa banyak]"},
+        {"bold": "Yang saya kerjakan:", "text": "[ISI: langkah utama dan tools]"},
+        {"bold": "Hasil:", "text": "[ISI: temuan, dashboard, atau dampaknya]"}
+      ],
+      "tools": [],
+      "link_label": "",
+      "link_url": "",
+      "background": "#FFD54A",
+      "text_color": "#14161B",
+      "highlight": "#2350D0",
+      "tilt": 1.5
+    },
+    {
+      "title": "[ISI: judul proyek 4]",
+      "period": "[ISI: bulan & tahun]",
+      "role": "[ISI: peranmu di proyek ini]",
+      "tagline": "[ISI: satu kalimat, masalah apa yang diselesaikan]",
+      "points": [
+        {"bold": "Data:", "text": "[ISI: data apa, dari mana, berapa banyak]"},
+        {"bold": "Yang saya kerjakan:", "text": "[ISI: langkah utama dan tools]"},
+        {"bold": "Hasil:", "text": "[ISI: temuan, dashboard, atau dampaknya]"}
+      ],
+      "tools": [],
+      "link_label": "",
+      "link_url": "",
+      "background": "#0B7285",
+      "text_color": "#FFFFFF",
+      "highlight": "#FFD54A",
+      "tilt": -1.5
+    }
+  ],
+  "experience": [
+    {
+      "period": "2–27 Februari 2026",
+      "position": "Intern Bagian Perencanaan",
+      "organization": "PT Perusahaan Listrik Negara (PLN)",
+      "points": [
+        "Mengelola dan memetakan data aset jaringan kelistrikan menggunakan QGIS.",
+        "Melakukan asset tagging dan input data terstruktur ke sistem IBM Maximo."
+      ]
+    },
+    {
+      "period": "Agustus 2025 – Februari 2026",
+      "position": "Student Ambassador",
+      "organization": "Google",
+      "points": [
+        "Mengedukasi mahasiswa di kampus tentang pemanfaatan AI Google, khususnya Gemini, secara etis dan praktis.",
+        "Membuat konten edukatif di media sosial agar rekan mahasiswa bisa memaksimalkan AI untuk produktivitas."
+      ]
+    },
+    {
+      "period": "28–30 Juli 2026",
+      "position": "Staff Divisi Mentor",
+      "organization": "LDKM 2026, Institut Teknologi PLN",
+      "points": ["Bagian dari panitia Latihan Dasar Kepemimpinan Mahasiswa 2026 bertema PAIDEIA."]
+    }
+  ],
+  "skills": [
+    {
+      "role": "Data & Analitik",
+      "toolkit": ["Excel", "Power BI", "Python", "Azure Databricks"],
+      "hard_skills": ["Pengolahan data", "Visualisasi data", "Apache Spark", "MLflow", "AutoML"]
+    },
+    {
+      "role": "Data Aset & Peta",
+      "toolkit": ["QGIS", "IBM Maximo"],
+      "hard_skills": ["Pemetaan data aset", "Asset tagging", "Input data terstruktur"]
+    },
+    {
+      "role": "Software Development",
+      "toolkit": ["Java", "C++", "PHP", "HTML/CSS", "SQL"],
+      "hard_skills": ["Pemrograman", "Basis data", "Web responsif"]
+    },
+    {
+      "role": "UI/UX & Desain",
+      "toolkit": ["Figma", "Canva"],
+      "hard_skills": ["Desain antarmuka", "Konten edukatif"]
+    }
+  ],
+  "soft_skills": ["Adaptif", "Empati", "Kesabaran", "Kolaborasi", "Multitasking", "Kejujuran", "Kerja sama tim"],
+  "certificates": [
+    {
+      "title": "Google Student Ambassador, Class of 2025",
+      "issuer": "Google",
+      "date": "2025",
+      "category": "Data & AI",
+      "featured": true,
+      "image": "/media/certificates/google-student-ambassador.jpg"
+    },
+    {
+      "title": "Gemini Certified Educator",
+      "issuer": "Google for Education",
+      "date": "21 September 2025, berlaku sampai 20 September 2028",
+      "category": "Data & AI",
+      "featured": true,
+      "image": "/media/certificates/gemini-certified-educator.jpg"
+    },
+    {
+      "title": "Explore Azure Databricks",
+      "issuer": "Microsoft Learn",
+      "date": "6 November 2025",
+      "category": "Data & AI",
+      "group": "Azure Databricks",
+      "image": "/media/certificates/azure-01-explore.jpg"
+    },
+    {
+      "title": "Use Apache Spark in Azure Databricks",
+      "issuer": "Microsoft Learn",
+      "date": "6 November 2025",
+      "category": "Data & AI",
+      "group": "Azure Databricks",
+      "image": "/media/certificates/azure-02-apache-spark.jpg"
+    },
+    {
+      "title": "Train a machine learning model in Azure Databricks",
+      "issuer": "Microsoft Learn",
+      "date": "6 November 2025",
+      "category": "Data & AI",
+      "group": "Azure Databricks",
+      "image": "/media/certificates/azure-03-train-ml-model.jpg"
+    },
+    {
+      "title": "Use MLflow in Azure Databricks",
+      "issuer": "Microsoft Learn",
+      "date": "6 November 2025",
+      "category": "Data & AI",
+      "group": "Azure Databricks",
+      "image": "/media/certificates/azure-04-mlflow.jpg"
+    },
+    {
+      "title": "Tune hyperparameters in Azure Databricks",
+      "issuer": "Microsoft Learn",
+      "date": "6 November 2025",
+      "category": "Data & AI",
+      "group": "Azure Databricks",
+      "image": "/media/certificates/azure-05-tune-hyperparameters.jpg"
+    },
+    {
+      "title": "Manage machine learning in production with Azure Databricks",
+      "issuer": "Microsoft Learn",
+      "date": "6 November 2025",
+      "category": "Data & AI",
+      "group": "Azure Databricks",
+      "image": "/media/certificates/azure-06-ml-in-production.jpg"
+    },
+    {
+      "title": "Use AutoML in Azure Databricks",
+      "issuer": "Microsoft Learn",
+      "date": "6 November 2025",
+      "category": "Data & AI",
+      "group": "Azure Databricks",
+      "image": "/media/certificates/azure-07-automl.jpg"
+    },
+    {
+      "title": "Train deep learning models in Azure Databricks",
+      "issuer": "Microsoft Learn",
+      "date": "6 November 2025",
+      "category": "Data & AI",
+      "group": "Azure Databricks",
+      "image": "/media/certificates/azure-08-deep-learning.jpg"
+    },
+    {
+      "title": "Magang 1 Bulan PLN Group",
+      "issuer": "Institut Teknologi PLN",
+      "date": "2–27 Februari 2026",
+      "category": "Pengalaman",
+      "featured": true,
+      "image": "/media/certificates/magang-pln.jpg"
+    },
+    {
+      "title": "Staff Divisi Mentor, LDKM 2026",
+      "issuer": "Institut Teknologi PLN",
+      "date": "28–30 Juli 2026",
+      "category": "Pengalaman",
+      "image": "/media/certificates/ldkm-2026-mentor.jpg"
+    },
+    {
+      "title": "Intro to Software Engineering",
+      "issuer": "RevoU",
+      "date": "29 Agustus 2025",
+      "category": "Pelatihan & Seminar",
+      "image": "/media/certificates/revou-intro-software-engineering.jpg"
+    },
+    {
+      "title": "Workshop Bootstrap: Website Responsif dan Portofolio Pribadi",
+      "issuer": "Lab Software Engineering, IT PLN",
+      "date": "13 Oktober 2024",
+      "category": "Pelatihan & Seminar",
+      "image": "/media/certificates/workshop-bootstrap-2024.jpg"
+    },
+    {
+      "title": "Seminar Nasional: Peran Green IT dan Big Data dalam Mendukung Transisi Industri 5.0",
+      "issuer": "Himpunan Mahasiswa Teknik Informatika IT PLN",
+      "date": "24 Juni 2026",
+      "category": "Pelatihan & Seminar",
+      "image": "/media/certificates/semnas-2026.jpg"
+    },
+    {
+      "title": "Seminar Nasional: Inovasi Teknologi Blockchain dan Strategi Keamanan Jaringan",
+      "issuer": "Fakultas Telematika Energi, IT PLN",
+      "date": "18 Juni 2025",
+      "category": "Pelatihan & Seminar",
+      "image": "/media/certificates/semnas-2025.jpg"
+    },
+    {
+      "title": "Symposium Energi: Shaping the Future",
+      "issuer": "Institut Teknologi PLN",
+      "date": "25 Juni 2026",
+      "category": "Pelatihan & Seminar",
+      "image": "/media/certificates/symposium-energi-2026.jpg"
+    },
+    {
+      "title": "Webinar: Negosiasi Efektif Berbasis Emotional Intelligence",
+      "issuer": "Lab Embedded System & Computer Network, IT PLN",
+      "date": "14 Juni 2026",
+      "category": "Pelatihan & Seminar",
+      "image": "/media/certificates/webinar-2026.jpg"
+    },
+    {
+      "title": "Webinar: Strategi Defensive Security di Tengah Serangan AI",
+      "issuer": "Lab Embedded System & Computer Network, IT PLN",
+      "date": "20 Oktober 2024",
+      "category": "Pelatihan & Seminar",
+      "image": "/media/certificates/webinar-2024.jpg"
+    },
+    {
+      "title": "Expo Tech ITPLN 2024/2025",
+      "issuer": "Institut Teknologi PLN",
+      "date": "7–10 Januari 2025",
+      "category": "Pelatihan & Seminar",
+      "image": "/media/certificates/expo-tech-2025.jpg"
+    }
+  ],
+  "journey": [
+    {
+      "year": 2022,
+      "place": "Biak, Papua",
+      "color": "#0B7285",
+      "pages": [{"caption": "Lulus dari SMAN 1 Biak, Mei 2022", "image": ""}]
+    },
+    {
+      "year": 2023,
+      "place": "Jakarta",
+      "color": "#6D3FC0",
+      "pages": [
+        {
+          "caption": "Mulai kuliah di IT PLN dan ikut KARISMA Renaisans, September 2023",
+          "image": "/media/certificates/karisma-2023.jpg"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "place": "Jakarta",
+      "color": "#C2412D",
+      "pages": [
+        {"caption": "Peserta LDKM 2024", "image": "/media/certificates/ldkm-2024-peserta.jpg"},
+        {"caption": "Workshop Bootstrap, 13 Oktober 2024", "image": "/media/certificates/workshop-bootstrap-2024.jpg"},
+        {"caption": "Webinar Defensive Security, 20 Oktober 2024", "image": "/media/certificates/webinar-2024.jpg"}
+      ]
+    },
+    {
+      "year": 2025,
+      "place": "Jakarta",
+      "color": "#2350D0",
+      "pages": [
+        {"caption": "Expo Tech ITPLN, 7–10 Januari 2025", "image": "/media/certificates/expo-tech-2025.jpg"},
+        {
+          "caption": "Mulai jadi Google Student Ambassador, Agustus 2025",
+          "image": "/media/certificates/google-student-ambassador.jpg"
+        },
+        {
+          "caption": "Gemini Certified Educator, 21 September 2025",
+          "image": "/media/certificates/gemini-certified-educator.jpg"
+        },
+        {
+          "caption": "8 modul Azure Databricks, 6 November 2025",
+          "image": "/media/certificates/azure-02-apache-spark.jpg"
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "place": "Jakarta",
+      "color": "#14161B",
+      "pages": [
+        {"caption": "Magang di PLN, 2–27 Februari 2026", "image": "/media/certificates/magang-pln.jpg"},
+        {
+          "caption": "Seminar Nasional Green IT dan Big Data, 24 Juni 2026",
+          "image": "/media/certificates/semnas-2026.jpg"
+        },
+        {"caption": "Staff Divisi Mentor LDKM, 28–30 Juli 2026", "image": "/media/certificates/ldkm-2026-mentor.jpg"}
+      ]
+    }
+  ],
+  "contact": [
+    {"label": "Email", "url": "mailto:nadilakusumad@gmail.com"},
+    {"label": "LinkedIn", "url": "https://www.linkedin.com/in/nadilakusumadewi"},
+    {"label": "GitHub", "url": ""},
+    {"label": "Instagram", "url": ""}
+  ]
+}
